@@ -21,8 +21,8 @@ async function main(){
         return main()
     }
 
-    const apiKey = response.apiKey
-    console.log("API Key is : ",apiKey)
+    // const apiKey = response.apiKey
+    // console.log("API Key is : ",apiKey)
 
     rl.close()
 }
